@@ -1,0 +1,13 @@
+{
+  "month": "2026-10",
+  "total_spend": 753359,
+  "prior_month_spend": 726514,
+  "change_pct": 3.7,
+  "top_team": "web",
+  "top_team_spend": 178277,
+  "anomaly_days": 3,
+  "anomaly_excess_cost": 1674,
+  "next_month_forecast": 747133,
+  "savings_opportunity": 46023,
+  "recommendation_count": 113
+}

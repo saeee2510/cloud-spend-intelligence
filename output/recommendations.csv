@@ -1,0 +1,114 @@
+resource_id,team,kind,action,monthly_cost,est_monthly_savings
+r0004,query-engine,vm,Shut down idle resource,862.79,862.79
+r0005,search,vm,Downsize one tier,1187.55,593.77
+r0007,security,bucket,Move to archive storage,524.85,367.39
+r0008,ingest,vm,Shut down idle resource,270.24,270.24
+r0012,search,vm,Downsize one tier,385.23,192.62
+r0021,ingest,vm,Downsize one tier,1325.56,662.78
+r0023,web,warehouse,Downsize one tier,604.65,302.32
+r0024,search,warehouse,Shut down idle resource,1404.33,1404.33
+r0046,security,bucket,Move to archive storage,612.9,429.03
+r0052,query-engine,warehouse,Downsize one tier,866.34,433.17
+r0053,ingest,bucket,Move to archive storage,437.4,306.18
+r0054,query-engine,bucket,Move to archive storage,520.05,364.03
+r0069,web,vm,Shut down idle resource,220.33,220.33
+r0070,search,vm,Downsize one tier,2000.66,1000.33
+r0075,query-engine,warehouse,Downsize one tier,256.96,128.48
+r0081,query-engine,vm,Downsize one tier,1467.76,733.88
+r0082,search,vm,Downsize one tier,175.76,87.88
+r0083,query-engine,vm,Downsize one tier,187.34,93.67
+r0085,ingest,vm,Downsize one tier,776.05,388.02
+r0089,ml-platform,bucket,Move to archive storage,367.38,257.17
+r0094,ml-platform,bucket,Move to archive storage,332.42,232.69
+r0095,web,bucket,Move to archive storage,118.07,82.65
+r0097,security,warehouse,Downsize one tier,207.08,103.54
+r0099,query-engine,vm,Downsize one tier,663.01,331.5
+r0102,ingest,vm,Shut down idle resource,707.44,707.44
+r0104,ml-platform,bucket,Move to archive storage,458.74,321.12
+r0105,ingest,vm,Downsize one tier,1368.34,684.17
+r0107,search,bucket,Move to archive storage,275.38,192.77
+r0114,web,vm,Downsize one tier,191.57,95.78
+r0117,search,vm,Shut down idle resource,120.25,120.25
+r0118,query-engine,vm,Downsize one tier,754.77,377.38
+r0124,ingest,bucket,Move to archive storage,459.82,321.87
+r0128,query-engine,vm,Downsize one tier,642.28,321.14
+r0129,security,bucket,Move to archive storage,220.52,154.36
+r0130,query-engine,vm,Shut down idle resource,1196.27,1196.27
+r0132,ml-platform,vm,Shut down idle resource,1880.91,1880.91
+r0134,search,vm,Downsize one tier,521.53,260.76
+r0138,web,vm,Downsize one tier,1857.83,928.91
+r0139,ml-platform,bucket,Move to archive storage,510.6,357.42
+r0140,web,vm,Shut down idle resource,1936.12,1936.12
+r0141,ml-platform,vm,Shut down idle resource,655.7,655.7
+r0143,web,bucket,Move to archive storage,81.99,57.39
+r0149,query-engine,vm,Shut down idle resource,218.6,218.6
+r0151,search,vm,Downsize one tier,646.25,323.12
+r0152,security,warehouse,Shut down idle resource,439.41,439.41
+r0157,search,vm,Shut down idle resource,264.44,264.44
+r0161,web,vm,Downsize one tier,226.16,113.08
+r0162,search,warehouse,Downsize one tier,409.42,204.71
+r0163,web,warehouse,Downsize one tier,1045.92,522.96
+r0166,ml-platform,warehouse,Downsize one tier,1366.94,683.47
+r0167,security,vm,Downsize one tier,262.17,131.09
+r0172,ml-platform,vm,Downsize one tier,215.74,107.87
+r0173,ml-platform,vm,Downsize one tier,1283.42,641.71
+r0184,query-engine,vm,Downsize one tier,695.17,347.58
+r0189,web,vm,Downsize one tier,1277.49,638.75
+r0192,security,bucket,Move to archive storage,529.02,370.31
+r0194,query-engine,bucket,Move to archive storage,211.07,147.75
+r0195,web,bucket,Move to archive storage,583.71,408.6
+r0198,web,bucket,Move to archive storage,377.28,264.1
+r0200,ml-platform,bucket,Move to archive storage,282.86,198.0
+r0206,web,vm,Downsize one tier,889.91,444.95
+r0211,ingest,vm,Downsize one tier,356.56,178.28
+r0214,ingest,warehouse,Downsize one tier,1143.84,571.92
+r0219,security,vm,Downsize one tier,776.27,388.13
+r0220,query-engine,vm,Shut down idle resource,339.12,339.12
+r0229,ml-platform,bucket,Move to archive storage,650.47,455.33
+r0233,security,warehouse,Downsize one tier,637.05,318.52
+r0235,web,vm,Downsize one tier,1045.76,522.88
+r0237,query-engine,bucket,Move to archive storage,786.64,550.65
+r0242,query-engine,bucket,Move to archive storage,96.1,67.27
+r0247,query-engine,vm,Shut down idle resource,632.8,632.8
+r0248,security,warehouse,Downsize one tier,766.86,383.43
+r0251,search,vm,Shut down idle resource,154.2,154.2
+r0257,security,vm,Shut down idle resource,459.65,459.65
+r0262,security,bucket,Move to archive storage,142.41,99.69
+r0265,search,bucket,Move to archive storage,524.09,366.86
+r0268,security,bucket,Move to archive storage,16.06,11.24
+r0271,query-engine,warehouse,Downsize one tier,841.03,420.51
+r0274,ingest,bucket,Move to archive storage,764.24,534.97
+r0285,ml-platform,vm,Downsize one tier,356.1,178.05
+r0287,ingest,vm,Downsize one tier,345.9,172.95
+r0293,security,bucket,Move to archive storage,318.79,223.15
+r0295,ingest,vm,Shut down idle resource,543.31,543.31
+r0296,security,vm,Downsize one tier,1650.31,825.15
+r0299,search,vm,Shut down idle resource,1209.55,1209.55
+r0301,security,vm,Downsize one tier,1176.52,588.26
+r0302,security,vm,Downsize one tier,340.31,170.16
+r0303,web,bucket,Move to archive storage,709.24,496.47
+r0304,web,warehouse,Downsize one tier,545.31,272.65
+r0308,ingest,warehouse,Shut down idle resource,596.59,596.59
+r0312,query-engine,vm,Shut down idle resource,321.62,321.62
+r0315,query-engine,warehouse,Downsize one tier,923.62,461.81
+r0317,ml-platform,vm,Downsize one tier,492.2,246.1
+r0320,ingest,vm,Downsize one tier,1384.34,692.17
+r0321,ml-platform,vm,Downsize one tier,1036.94,518.47
+r0326,ml-platform,bucket,Move to archive storage,250.02,175.01
+r0327,ml-platform,vm,Shut down idle resource,533.04,533.04
+r0330,ml-platform,warehouse,Shut down idle resource,489.75,489.75
+r0334,security,vm,Downsize one tier,892.5,446.25
+r0343,search,vm,Shut down idle resource,369.17,369.17
+r0347,ml-platform,vm,Downsize one tier,549.19,274.6
+r0348,ingest,warehouse,Downsize one tier,1684.61,842.3
+r0353,ingest,vm,Downsize one tier,939.71,469.86
+r0357,security,bucket,Move to archive storage,31.94,22.36
+r0361,query-engine,vm,Downsize one tier,401.3,200.65
+r0363,ml-platform,bucket,Move to archive storage,243.47,170.43
+r0365,security,vm,Downsize one tier,169.5,84.75
+r0372,search,bucket,Move to archive storage,115.05,80.53
+r0376,ml-platform,bucket,Move to archive storage,176.25,123.37
+r0386,ingest,vm,Downsize one tier,530.78,265.39
+r0390,ingest,warehouse,Downsize one tier,569.81,284.9
+r0393,search,warehouse,Downsize one tier,461.39,230.69
+r0398,web,vm,Downsize one tier,197.03,98.52
